@@ -1,119 +1,116 @@
-<!-- VJHANISH / NEURAL LAB — ULTIMATE PROFILE -->
+<!-- HANISH J | AI ENGINEERING PORTFOLIO -->
 <div align="center">
-  <img src="assets/hero.png" alt="Hanish Jamberi — AI and ML student, 3D neural processor concept" width="100%" />
+  <img src="assets/hero.png" width="100%" alt="Hanish J — AI Developer and Artificial Intelligence &amp; Machine Learning student" />
   <br/><br/>
-  <a href="https://www.linkedin.com/in/hanish-j-751a9a329"><img src="https://img.shields.io/badge/LinkedIn-10243B?style=for-the-badge&amp;logo=linkedin&amp;logoColor=68F4DE" alt="LinkedIn" /></a>
-  <a href="mailto:hanish14350@gmail.com"><img src="https://img.shields.io/badge/Email-10243B?style=for-the-badge&amp;logo=gmail&amp;logoColor=68F4DE" alt="Email" /></a>
-  <a href="https://github.com/Vjhanish"><img src="https://img.shields.io/badge/GitHub-10243B?style=for-the-badge&amp;logo=github&amp;logoColor=68F4DE" alt="GitHub" /></a>
-  <a href="https://www.instagram.com/_hxnish._/"><img src="https://img.shields.io/badge/Instagram-10243B?style=for-the-badge&amp;logo=instagram&amp;logoColor=68F4DE" alt="Instagram" /></a>
-  <br/><br/>
-  <strong>AI & ML · Intelligent agents · Full-stack engineering</strong>
-  <br/>
-  <sub>Exploring the space between research and real-world products.</sub>
+  <a href="https://github.com/Vjhanish"><img src="assets/icons/github.svg" alt="GitHub" height="34" /></a>
+  <a href="https://www.linkedin.com/in/hanish-j"><img src="assets/icons/linkedin.svg" alt="LinkedIn" height="34" /></a>
+  <a href="mailto:hanish14350@gmail.com"><img src="assets/icons/email.svg" alt="Email" height="34" /></a>
+  <a href="https://leetcode.com/u/HANISH143/"><img src="assets/icons/leetcode.svg" alt="LeetCode" height="34" /></a>
+  <a href="https://www.instagram.com/_hxnish._/"><img src="assets/icons/instagram.svg" alt="Instagram" height="34" /></a>
 </div>
 
-## 01 — The engineer in progress
+# Hanish J · AI & Machine Learning Student
 
-I'm Hanish Jamberi, a B.E. Computer Science (AI & ML) student from Tamil Nadu, India. I'm learning to build intelligent systems that are useful, reliable and thoughtfully designed. My long-term ambition is to become an AI engineer at OpenAI.
+I build practical AI applications using Python, generative AI APIs, machine learning, computer vision, automation and web technologies. My focus is turning real-world problems into accessible, user-focused software. I'm particularly interested in generative AI, intelligent systems, computer vision, AI automation and practical software development.
 
-```python
-class HanishJamberi:
-    focus = ["Machine learning", "AI agents", "LLMs", "Full-stack development"]
-    learning = ["System design", "Model evaluation", "Cloud-native engineering"]
-    mission = "Turn ideas into intelligent, practical software"
-```
+**Currently:** B.E. Artificial Intelligence & Machine Learning · K.S. Rangasamy College of Technology · 2024–2028 · Tamil Nadu, India.
 
-<div align="center">
-  <img src="assets/neural-orbit.gif" alt="Animated rotating 3D neural network concept" width="100%" />
-</div>
-
-## 02 — Research & engineering interests
-
-| AI / ML | Software systems |
-| :--- | :--- |
-| Model training, evaluation and experimentation | Full-stack application architecture |
-| Agentic systems, LLMs and retrieval | System design, APIs and deployment |
-| Data pipelines and responsible AI | Cloud, containers and open source |
-
-```mermaid
-flowchart LR
-    A[Data] --> B[Prepare]
-    B --> C[Model / Agent]
-    C --> D[Evaluate]
-    D --> E[Deploy]
-    E --> F[Monitor]
-    F -. Feedback .-> B
-```
-
-*Conceptual ML engineering workflow.*
-
-## 03 — Technology arsenal
-
-Tools I use or explore while learning.
+## 🧠 Selected AI projects
 
 <table>
-<tr><td><b>🤖 AI / ML</b></td><td><img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" /> <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&amp;logo=tensorflow&amp;logoColor=white" /> <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&amp;logo=pytorch&amp;logoColor=white" /> <img alt="Keras" src="https://img.shields.io/badge/Keras-D00000?style=flat-square&amp;logo=keras&amp;logoColor=white" /> <img alt="Pandas" src="https://img.shields.io/badge/Pandas-150458?style=flat-square&amp;logo=pandas&amp;logoColor=white" /> <img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=flat-square&amp;logo=numpy&amp;logoColor=white" /> <img alt="Matplotlib" src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&amp;logo=plotly&amp;logoColor=white" /></td></tr>
-<tr><td><b>🎨 Frontend</b></td><td><img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&amp;logo=html5&amp;logoColor=white" /> <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&amp;logo=css3&amp;logoColor=white" /> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&amp;logo=javascript&amp;logoColor=black" /> <img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" /> <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=flat-square&amp;logo=nextdotjs&amp;logoColor=white" /> <img alt="TailwindCSS" src="https://img.shields.io/badge/TailwindCSS-06B6D4?style=flat-square&amp;logo=tailwindcss&amp;logoColor=white" /></td></tr>
-<tr><td><b>⚙️ Backend</b></td><td><img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white" /> <img alt="Express.js" src="https://img.shields.io/badge/Express.js-000000?style=flat-square&amp;logo=express&amp;logoColor=white" /> <img alt="PHP" src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&amp;logo=php&amp;logoColor=white" /></td></tr>
-<tr><td><b>📱 Mobile</b></td><td><img alt="Flutter" src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&amp;logo=flutter&amp;logoColor=white" /> <img alt="Dart" src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&amp;logo=dart&amp;logoColor=white" /></td></tr>
-<tr><td><b>💾 Databases</b></td><td><img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&amp;logo=mysql&amp;logoColor=white" /> <img alt="SQLite" src="https://img.shields.io/badge/SQLite-07405E?style=flat-square&amp;logo=sqlite&amp;logoColor=white" /> <img alt="SQL Server" src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&amp;logo=microsoftsqlserver&amp;logoColor=white" /></td></tr>
-<tr><td><b>☁️ Cloud & DevOps</b></td><td><img alt="Google Cloud" src="https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&amp;logo=googlecloud&amp;logoColor=white" /> <img alt="Cloudflare" src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&amp;logo=cloudflare&amp;logoColor=white" /> <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&amp;logo=docker&amp;logoColor=white" /> <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat-square&amp;logo=git&amp;logoColor=white" /> <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=flat-square&amp;logo=github&amp;logoColor=white" /></td></tr>
-<tr><td><b>🛠️ Tools</b></td><td><img alt="VS Code" src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&amp;logo=visualstudiocode&amp;logoColor=white" /> <img alt="WordPress" src="https://img.shields.io/badge/WordPress-21759B?style=flat-square&amp;logo=wordpress&amp;logoColor=white" /> <img alt="FFmpeg" src="https://img.shields.io/badge/FFmpeg-171717?style=flat-square&amp;logo=ffmpeg&amp;logoColor=white" /> <img alt="Postman" src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&amp;logo=postman&amp;logoColor=white" /></td></tr>
+<tr><td width="12%" align="center"><img src="assets/icons/health-symbol.svg" alt="" width="24" /><br/>01</td><td><b>Pranava Health AI</b><br/><i>AI-powered health assistance platform · Developed</i><br/><br/>Symptom analysis and preliminary health guidance using the Google Gemini API and medication information. Integrated multilingual and voice-enabled interaction, plus location-based doctor and hospital discovery. Designed for accessible, user-focused preliminary assistance, not a substitute for professional medical advice.<br/><br/><img src="assets/icons/google-gemini.svg" alt="Google Gemini" height="34" /> <img src="assets/icons/voice-interaction.svg" alt="Voice Interaction" height="34" /> <img src="assets/icons/location-discovery.svg" alt="Location Discovery" height="34" /></td></tr>
+<tr><td align="center"><img src="assets/icons/nutrition-symbol.svg" alt="" width="24" /><br/>02</td><td><b>NutriOn</b><br/><i>AI-powered nutrition &amp; wellness solution · Designed</i><br/><br/>AI-driven personalized food guidance and user-centric recommendations, applying AI concepts to nutrition insights and practical wellness assistance.<br/><br/><img src="assets/icons/personalization.svg" alt="Personalization" height="34" /> <img src="assets/icons/ai-wellness.svg" alt="AI Wellness" height="34" /></td></tr>
+<tr><td align="center"><img src="assets/icons/disaster-symbol.svg" alt="" width="24" /><br/>03</td><td><b>Surakshaa</b><br/><i>AI-based disaster &amp; landslide early warning · Proposed concept</i><br/><br/>Multi-source AI system concept for monitoring vulnerable regions using satellite, weather and environmental data. Designed to support early warnings, risk identification and emergency response by combining AI models and data sources.<br/><br/><img src="assets/icons/satellite-data.svg" alt="Satellite Data" height="34" /> <img src="assets/icons/weather-data.svg" alt="Weather Data" height="34" /> <img src="assets/icons/risk-monitoring.svg" alt="Risk Monitoring" height="34" /></td></tr>
 </table>
 
-## 04 — Projects & open source
+<a href="https://github.com/Vjhanish?tab=repositories"><img src="assets/icons/explore-repositories.svg" alt="Explore Repositories" height="34" /></a>
 
-Explore my repositories for experiments, applications and learning projects. I aim to build AI-powered products and contribute to open source while documenting my progress.
+## ⚡ Technical toolkit
+
+<table>
+<tr><td width="23%"><img src="assets/icons/ai-ml-symbol.svg" alt="" width="24" /> <b>AI / ML</b></td><td><img src="assets/icons/machine-learning.svg" alt="Machine Learning" height="34" /> <img src="assets/icons/generative-ai.svg" alt="Generative AI" height="34" /> <img src="assets/icons/prompt-engineering.svg" alt="Prompt Engineering" height="34" /> <img src="assets/icons/ai-automation.svg" alt="AI Automation" height="34" /> <img src="assets/icons/openai-api.svg" alt="OpenAI API" height="34" /> <img src="assets/icons/google-gemini.svg" alt="Google Gemini" height="34" /> <img src="assets/icons/hugging-face.svg" alt="Hugging Face" height="34" /></td></tr>
+<tr><td width="23%"><img src="assets/icons/programming-symbol.svg" alt="" width="24" /> <b>Programming</b></td><td><img src="assets/icons/python.svg" alt="Python" height="34" /> <img src="assets/icons/java.svg" alt="Java" height="34" /> <img src="assets/icons/c.svg" alt="C" height="34" /> <img src="assets/icons/sql.svg" alt="SQL" height="34" /> <img src="assets/icons/html.svg" alt="HTML" height="34" /> <img src="assets/icons/css.svg" alt="CSS" height="34" /></td></tr>
+<tr><td width="23%"><img src="assets/icons/web-app-development-symbol.svg" alt="" width="24" /> <b>Web / App Development</b></td><td><img src="assets/icons/flask.svg" alt="Flask" height="34" /> <img src="assets/icons/react-js.svg" alt="React.js" height="34" /> <img src="assets/icons/node-js.svg" alt="Node.js" height="34" /> <img src="assets/icons/express-js.svg" alt="Express.js" height="34" /> <img src="assets/icons/kivy.svg" alt="Kivy" height="34" /> <img src="assets/icons/rest-apis.svg" alt="REST APIs" height="34" /></td></tr>
+<tr><td width="23%"><img src="assets/icons/computer-vision-libraries-symbol.svg" alt="" width="24" /> <b>Computer Vision / Libraries</b></td><td><img src="assets/icons/opencv.svg" alt="OpenCV" height="34" /> <img src="assets/icons/mediapipe.svg" alt="MediaPipe" height="34" /> <img src="assets/icons/numpy.svg" alt="NumPy" height="34" /> <img src="assets/icons/pyautogui.svg" alt="PyAutoGUI" height="34" /> <img src="assets/icons/matlab.svg" alt="MATLAB" height="34" /></td></tr>
+<tr><td width="23%"><img src="assets/icons/ai-tools-platforms-symbol.svg" alt="" width="24" /> <b>AI Tools &amp; Platforms</b></td><td><img src="assets/icons/openai.svg" alt="OpenAI" height="34" /> <img src="assets/icons/google-gemini.svg" alt="Google Gemini" height="34" /> <img src="assets/icons/chatgpt.svg" alt="ChatGPT" height="34" /> <img src="assets/icons/claude.svg" alt="Claude" height="34" /> <img src="assets/icons/cursor-ai.svg" alt="Cursor AI" height="34" /> <img src="assets/icons/comfyui.svg" alt="ComfyUI" height="34" /> <img src="assets/icons/hugging-face.svg" alt="Hugging Face" height="34" /></td></tr>
+<tr><td width="23%"><img src="assets/icons/cloud-dev-tools-symbol.svg" alt="" width="24" /> <b>Cloud / Dev Tools</b></td><td><img src="assets/icons/git.svg" alt="Git" height="34" /> <img src="assets/icons/github.svg" alt="GitHub" height="34" /> <img src="assets/icons/firebase.svg" alt="Firebase" height="34" /> <img src="assets/icons/google-cloud-platform.svg" alt="Google Cloud Platform" height="34" /> <img src="assets/icons/n8n.svg" alt="n8n" height="34" /></td></tr>
+</table>
+
+<div align="center"><img src="assets/neural-orbit.gif" width="100%" alt="Rotating conceptual 3D neural network" /></div>
+
+## 🎓 Education
+
+| Qualification | Institution | Period | Result |
+| :--- | :--- | :--- | :--- |
+| 🎓 B.E. Artificial Intelligence & Machine Learning | K.S. Rangasamy College of Technology, Tiruchengode, Tamil Nadu | Aug 2024 – May 2028 | **CGPA 7.95** |
+| 📘 Higher Secondary Education | Pachamuthu Matric Higher Secondary School, Dharmapuri, Tamil Nadu | 2022–2024 | **81%** |
+
+## 🏅 Certifications & leadership
+
+| Credential | Issuer |
+| :--- | :--- |
+| <img src="assets/icons/oracle.svg" alt="Oracle" height="34" /> Oracle AI Agent Studio for Fusion Applications Foundations Associate | Oracle |
+| <img src="assets/icons/oracle-cloud.svg" alt="Oracle Cloud" height="34" /> Oracle Cloud Infrastructure 2025 Certified Generative AI Professional | Oracle |
+| <img src="assets/icons/mongodb.svg" alt="MongoDB" height="34" /> MongoDB Basics for Students | MongoDB |
+
+**AEVA Association**
+
+- 👥 Technical Coordinator · 2026–2027
+- 📅 Event Coordinator · 2025–2026
+
+## 💻 Problem solving · LeetCode
 
 <div align="center">
-  <a href="https://github.com/Vjhanish?tab=repositories"><img src="https://img.shields.io/badge/Explore_repositories-10243B?style=for-the-badge&amp;logo=github&amp;logoColor=68F4DE" alt="Explore repositories" /></a>
+  <a href="https://leetcode.com/u/HANISH143/"><img src="assets/leetcode.svg" width="100%" alt="LeetCode HANISH143: rank 375273; Python 248, Java 124, C 75 problems solved by language; snapshot 9 Dec 2026" /></a>
+  <br/>
+  <a href="https://leetcode.com/u/HANISH143/"><img src="assets/icons/view-leetcode-profile.svg" alt="View LeetCode Profile" height="34" /></a>
 </div>
 
-## 05 — GitHub intelligence dashboard
+| Fundamentals | Intermediate | Advanced |
+| :--- | :--- | :--- |
+| Array (206) · String (103) · Sorting (48) | Hash Table (90) · Math (84) · Greedy (31) | Dynamic Programming (68) · Backtracking (25) · Divide and Conquer (9) |
+
+<sub>Source: <a href="https://leetcode.com/u/HANISH143/">public LeetCode profile</a>, snapshot 9 December 2026. Language and topic counts may overlap; no total solved count is inferred. Visit the profile for current stats.</sub>
+
+## 📊 GitHub contribution intelligence
 
 <div align="center">
   <img src="assets/telemetry.png" width="100%" alt="Contribution totals, active days and peak daily activity" />
-  <img src="assets/contribution-city.png" width="100%" alt="Isometric 3D contribution calendar city" />
-  <img src="assets/activity-signal.png" width="100%" alt="30-day activity graph and coding streaks" />
+  <img src="assets/contribution-city.png" width="100%" alt="Isometric 3D contribution calendar skyline" />
+  <img src="assets/activity-signal.png" width="100%" alt="30-day contribution activity and streaks" />
 </div>
 
-<sub>Calendar visuals update daily through GitHub Actions. Before the first successful refresh, sample graphics are explicitly marked as demonstrations.</sub>
+<sub>Daily GitHub Actions refresh. Demo-labelled visuals are illustrative until the first successful calendar fetch.</sub>
 
-## 06 — Achievements
+## 🏆 GitHub trophies
 
 <div align="center">
-  <a href="https://trophygithubreadmelang.cybee.dpdns.org/?username=Vjhanish">
-    <img src="https://trophygithubreadmelang.cybee.dpdns.org/?username=Vjhanish" alt="Vjhanish GitHub trophies" width="100%" />
-  </a>
+  <a href="https://trophygithubreadmelang.cybee.dpdns.org/?username=Vjhanish"><img src="https://trophygithubreadmelang.cybee.dpdns.org/?username=Vjhanish" width="100%" alt="Vjhanish GitHub trophies" /></a>
 </div>
 
-## 07 — Neural arcade
+## 🐍 Contribution arcade
 
 <div align="center">
-  <img src="assets/snake-neon.gif" width="100%" alt="Neon contribution snake animation" />
-  <img src="assets/chase-gold.gif" width="100%" alt="Pac-Man-style contribution chase animation" />
+  <img src="assets/snake-neon.gif" width="100%" alt="Green snake slowly consumes contribution cells with a connected body and food counter" />
 </div>
 
 <details>
-<summary>Two more contribution snake themes — ultraviolet and gold</summary>
+<summary>🎮 More arcade themes: violet snake, golden snake, maze chase</summary>
 <br/>
-<img src="assets/snake-violet.gif" width="100%" alt="Ultraviolet contribution snake animation" />
-<img src="assets/snake-gold.gif" width="100%" alt="Gold contribution snake animation" />
+<img src="assets/snake-violet.gif" width="100%" alt="Violet Snake animation" />
+<img src="assets/snake-gold.gif" width="100%" alt="Gold Snake animation" />
+<img src="assets/chase-gold.gif" width="100%" alt="Maze chase animation" />
 </details>
 
-**Play the real game:** [Neural Arcade](https://vjhanish.github.io/Vjhanish/) — Classic, Turbo and Portal modes, keyboard and mobile controls. The game opens on GitHub Pages after site setup; README animations are visual previews, not interactive games.
+<div align="center"><a href="https://vjhanish.github.io/Vjhanish/"><img src="assets/icons/play-snake.svg" alt="Play Snake" height="34" /></a></div>
 
-## 08 — Learning roadmap
+<sub>Animations traverse one cell every 200 ms. The playable Snake has relaxed Classic, faster Turbo and wraparound Portal modes with keyboard and touch controls. GitHub Pages setup is required for the live game.</sub>
 
-| Explore | Build | Improve |
-| :--- | :--- | :--- |
-| AI agents & LLMs | AI-powered applications | Evaluation and responsible AI |
-| System design | Full-stack products | Reliability and performance |
-| Cloud-native architecture | Open-source contributions | Engineering fundamentals |
+## 🔭 Interests & direction
+
+AI & machine learning · building intelligent systems · exploring AI tools and open-source technologies · coding. My long-term ambition is to become an AI engineer at OpenAI.
 
 <div align="center">
-  <br/>
-  <strong>Build with curiosity. Learn with purpose.</strong>
-  <br/><br/>
-  <a href="mailto:hanish14350@gmail.com">Get in touch</a> · <a href="https://github.com/Vjhanish">GitHub</a> · <a href="https://www.linkedin.com/in/hanish-j-751a9a329">LinkedIn</a>
+  <b>Build practical intelligence. Keep learning.</b><br/><br/>
+  <a href="mailto:hanish14350@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/hanish-j">LinkedIn</a> · <a href="https://leetcode.com/u/HANISH143/">LeetCode</a> · <a href="https://github.com/Vjhanish">GitHub</a>
 </div>

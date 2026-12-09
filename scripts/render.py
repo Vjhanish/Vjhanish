@@ -39,9 +39,9 @@ def hero():
     d.polygon([(899,118),(925,128),(899,138),(873,128)],fill='#e6fffb')
     for r in (91,119,151): d.arc((899-r,155-r*.48,899+r,155+r*.48),190,345,fill='#68b9d8',width=2)
     text(d,(56,42),'H J   /   N E U R A L   L A B',18,CY,True)
-    text(d,(54,105),'HANISH',76,INK,True); text(d,(54,183),'JAMBERI',76,INK,True)
-    text(d,(58,281),'AI & ML STUDENT  /  FULL-STACK DEVELOPMENT',18,CY,True)
-    text(d,(58,321),'Intelligent systems. Thoughtful engineering.',22,MUT)
+    text(d,(54,104),'HANISH J',78,INK,True); text(d,(57,195),'AI DEVELOPER',40,INK,True)
+    text(d,(58,281),'B.E. ARTIFICIAL INTELLIGENCE & MACHINE LEARNING',18,CY,True)
+    text(d,(58,321),'Building useful AI for real-world problems.',22,MUT)
     d.line((58,378,650,378),fill='#33506f',width=2)
     text(d,(58,392),'@Vjhanish     •     TAMIL NADU, INDIA',15,MUT)
     text(d,(819,401),'NEURAL CORE / CONCEPT ART',13,MUT)
@@ -101,27 +101,45 @@ def skyline(weeks,demo):
         d.rounded_rectangle((824,y,1167,y+76),radius=12,fill='#14243d',outline='#385572'); text(d,(840,y+9),label,13,MUT); text(d,(840,y+28),'—' if demo else f'{v} days',27,CY,True)
     im.save(OUT/'activity-signal.png')
 def arcade(weeks,demo,theme,kind='snake'):
-    g=grid(weeks); cols=len(weeks); rows=7; size=19; w=1100; h=218; ox=(w-cols*size)//2; oy=53
-    colors={'neon':('#56f5cf','#1e5f59','#102d38'),'violet':('#bd9bff','#624991','#242743'),'gold':('#ffd166','#8c6235','#302a35')}; head,mid,dim=colors[theme]
-    path=[(i,j) for i in range(cols) for j in (range(rows) if i%2==0 else range(rows-1,-1,-1))]; frames=[]; consumed=set(); step=5
-    for k in sorted(set(range(0,len(path),step)) | {len(path)-1}):
-        consumed.update(path[:k+1]); im,d=base(w,h); text(d,(24,14),('CONTRIBUTION SNAKE' if kind=='snake' else 'PIXEL CHASE')+' / '+theme.upper(),19,head,True)
-        text(d,(830,17),'DEMO • NOT LIVE DATA' if demo else '@Vjhanish / LIVE SNAPSHOT',12,MUT)
-        for (i,j),v in g.items():
-            x=ox+i*size; y=oy+j*size; col=dim if (i,j) in consumed or not v else mid if v<5 else head
-            d.rounded_rectangle((x,y,x+15,y+15),radius=3,fill=col)
+    g=grid(weeks); cols=len(weeks); size=17; w=1000; h=206; ox=(w-cols*size)//2; oy=54
+    colors={'neon':('#83e377','#37a96b','#192e2c'),'violet':('#d3b1ff','#8461d1','#292739'),'gold':('#ffcf72','#c38737','#332d27')}; head,body,dim=colors[theme]
+    path=[(i,j) for i in range(cols) for j in (range(7) if i%2==0 else range(6,-1,-1))]
+    def pos(p): return (ox+p[0]*size+size//2,oy+p[1]*size+size//2)
+    bg='#0b1622'; im=Image.new('RGB',(w,h),bg); d=ImageDraw.Draw(im)
+    d.rounded_rectangle((1,1,w-2,h-2),radius=16,outline='#314756',width=2)
+    text(d,(22,15),'SNAKE / '+theme.upper() if kind=='snake' else 'MAZE CHASE / GOLD',20,head,True)
+    text(d,(w-260,19),'DEMO CALENDAR' if demo else '@Vjhanish / CALENDAR',13,MUT)
+    for p in path:
+        x,y=pos(p); d.rounded_rectangle((x-7,y-7,x+7,y+7),radius=3,fill=dim)
+    d.line((22,180,w-22,180),fill='#314756'); static=im.copy(); frames=[]; score=0; length=4
+    from PIL import ImageColor
+    palette=Image.new('P',(1,1)); rgb=[ImageColor.getrgb(c) for c in (bg,'#314756',INK,MUT,'white','black',head,body,dim,'#ffd166','#ef8b73','#ad8aff','#07131f')]; palette.putpalette([v for t in (rgb+[(0,0,0)]*(256-len(rgb))) for v in t])
+    remaining={p for p,v in g.items() if v>0}
+    for k,p in enumerate(path):
+        if p in remaining: remaining.remove(p); score+=1; length=min(22,4+score//3)
+        frame=static.copy(); d=ImageDraw.Draw(frame)
+        for q in remaining:
+            x,y=pos(q); r=3 if g[q]<5 else 5; d.ellipse((x-r,y-r,x+r,y+r),fill=body); d.ellipse((x-1,y-2,x+1,y),fill=head)
+        x,y=pos(p); prev=path[max(0,k-1)]; dx,dy=p[0]-prev[0],p[1]-prev[1]
+        if not dx and not dy: dy=1
         if kind=='snake':
-            for n,(i,j) in enumerate(reversed(path[max(0,k-10):k+1])):
-                x=ox+i*size; y=oy+j*size; d.rounded_rectangle((x-1,y-1,x+16,y+16),radius=5,fill=head if n==0 else mid,outline=head,width=1)
-                if n==0: d.ellipse((x+4,y+4,x+7,y+7),fill=BG); d.ellipse((x+10,y+4,x+13,y+7),fill=BG)
+            trail=[pos(q) for q in path[max(0,k-length+1):k+1]]
+            if len(trail)>1:
+                d.line(trail,fill='#07131f',width=16,joint='curve'); d.line(trail,fill=body,width=12,joint='curve')
+                for tx,ty in trail: d.ellipse((tx-6,ty-6,tx+6,ty+6),fill=body)
+                d.line(trail,fill=head,width=3,joint='curve')
+            d.ellipse((x-8,y-8,x+8,y+8),fill=head,outline='#07131f',width=1)
+            for sign in (-1,1):
+                ex=x+dx*3-dy*sign*3; ey=y+dy*3+dx*sign*3; d.ellipse((ex-1,ey-1,ex+1,ey+1),fill='#07131f')
         else:
-            i,j=path[k]; x=ox+i*size; y=oy+j*size; d.pieslice((x-3,y-3,x+19,y+19),35,325,fill=head)
-            for n in (9,18):
-                i,j=path[max(0,k-n)]; x=ox+i*size; y=oy+j*size; d.rounded_rectangle((x,y,x+15,y+15),radius=5,fill=PUR)
-                d.ellipse((x+3,y+3,x+6,y+6),fill=INK); d.ellipse((x+9,y+3,x+12,y+6),fill=INK)
-        text(d,(24,191),'Animated calendar traversal  /  '+('demonstration' if demo else 'generated from your contribution calendar'),12,MUT)
-        frames.append(im)
-    name=f'{kind}-{theme}.gif'; frames[0].save(OUT/name,save_all=True,append_images=frames[1:],duration=105,loop=0,optimize=True,disposal=2)
+            angle={(1,0):0,(0,1):90,(-1,0):180,(0,-1):270}[(dx,dy)]; mouth=18 if k%2 else 40
+            d.pieslice((x-8,y-8,x+8,y+8),angle+mouth,angle+360-mouth,fill=head)
+            for lag,c in [(9,'#ef8b73'),(17,'#ad8aff')]:
+                gx,gy=pos(path[max(0,k-lag)]); d.rounded_rectangle((gx-6,gy-7,gx+6,gy+6),radius=4,fill=c); d.ellipse((gx-4,gy-3,gx-1,gy),fill='white'); d.ellipse((gx+1,gy-3,gx+4,gy),fill='white')
+        text(d,(22,185),f'FOOD {score:03d}   /   {len(remaining):03d} LEFT',12,INK,True); text(d,(w-275,185),'PREVIEW  /  SLOW CALENDAR RUN',12,MUT)
+        frames.append(frame.quantize(palette=palette,dither=Image.Dither.NONE))
+    durations=[200]*len(frames); durations[0]=500; durations[-1]=1600
+    frames[0].save(OUT/f'{kind}-{theme}.gif',save_all=True,append_images=frames[1:],duration=durations,loop=0,optimize=True,disposal=1)
 def orbit():
     # Rotating three-dimensional point cloud, perspective projection and depth ordering.
     pts=[]
@@ -141,7 +159,7 @@ def orbit():
         text(d,(40,37),'NEURAL FIELD / 3D STUDY',18,CY,True); text(d,(40,89),'Learn. Build.',42,INK,True); text(d,(40,139),'Iterate.',42,INK,True)
         text(d,(42,213),'Rotating perspective-projected network',16,MUT); text(d,(42,239),'Concept visualization • not a trained model',14,MUT)
         frames.append(im)
-    frames[0].save(OUT/'neural-orbit.gif',save_all=True,append_images=frames[1:],duration=75,loop=0,optimize=True,disposal=2)
+    frames[0].save(OUT/'neural-orbit.gif',save_all=True,append_images=frames[1:],duration=120,loop=0,optimize=True,disposal=2)
 def main():
     parser=argparse.ArgumentParser(); parser.add_argument('--demo',action='store_true'); args=parser.parse_args(); OUT.mkdir(exist_ok=True)
     weeks=calendar(args.demo)

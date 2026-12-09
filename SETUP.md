@@ -9,3 +9,10 @@
 ## Local regeneration
 
 With Python 3.12 installed, run `python -m pip install Pillow==11.3.0` and `python scripts/render.py --demo` for a sample build. For live data supply your own GitHub token securely as `GITHUB_TOKEN` in your shell and omit `--demo`. Never commit tokens. Images are generated from a GraphQL calendar query and reflect the contributions visible to that token; private activity may be absent. No live GitHub execution was performed when packaging this ZIP.
+
+## Resume and LeetCode edition
+
+- The README uses the resume's name, education, skills, three projects, certifications, association roles and interests. Project status follows the resume (developed, designed, or proposed concept). The personal phone number is intentionally omitted from the public profile. The resume itself is not bundled.
+- The resume lists a different GitHub URL (`github.com/vjhanish-at-github`). The profile package keeps `Vjhanish`, the account you supplied previously and whose public profile identifies Hanish J. The alternate URL could not be verified. LinkedIn uses the resume's URL.
+- LeetCode displays a verified public snapshot from 9 December 2026 (rank and language/topic counts); click the card for current values. No unverified aggregate total is shown. Update `assets/leetcode.svg` and the accompanying README snapshot when needed.
+- The technology badges are original locally hosted monogram icons, not official brand logos. All GIFs use connected bodies, directional eyes and 200 ms adjacent-cell movement (roughly 75 seconds per calendar pass). The playable game uses 240 ms Classic, 155 ms Turbo and 205 ms Portal movement. All local image references, SVG XML, GIF decoding, Python syntax, YAML parsing and JavaScript game logic were checked. Live GitHub workflow, Pages and the external trophy service have not been tested.
