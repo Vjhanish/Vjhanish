@@ -1,22 +1,11 @@
-# Install the Vjhanish GitHub profile
+# Install the Ultimate Neural Lab profile
 
-1. Extract the ZIP. Copy its contents (including the hidden `.github` folder) to the root of your public `Vjhanish/Vjhanish` profile repository. Preserve the folder structure.
-2. Commit the files to the default branch. Do not delete existing unrelated files or workflows. If the repository is new, create it as public with the same name as your account.
-3. Open the repository's Actions tab, enable workflows if prompted, select **Profile visuals**, then choose **Run workflow** on the default branch. The first run replaces the four setup SVGs with your actual contribution visuals. It refreshes daily afterward.
-4. The workflow uses the repository's built-in GitHub token with `contents: write`. No personal token is required for the default setup. If push is rejected, check repository Actions permissions and default branch protection rules. Review any third-party Actions before enabling them; their release tags are mutable.
-5. Review the rendered profile. The trophy URL is exactly your supplied URL. External trophy, statistics, typing and activity services can fail or be rate limited independently of your README. Live rendering has not been tested here. Your private contributions depend on GitHub profile visibility settings.
+1. Extract the ZIP. Upload its contents (not the enclosing folder) to your public `Vjhanish/Vjhanish` profile repository. Keep the `assets`, `docs`, `scripts`, and `.github/workflows` directories intact. Use Git or GitHub Desktop if your upload interface hides `.github`. Replace the old README and remove the old `profile-visuals.yml` workflow if present; it is not needed.
+2. The local artwork and animated GIFs display immediately. Calendar artwork is explicitly marked DEMO until real contribution data is retrieved; it does not represent your account activity yet.
+3. Under Actions, select **Ultimate profile refresh**, then **Run workflow** on the default branch. Enable Actions if prompted. The workflow requests `contents: write`; organization policy or branch protection must allow the bot to commit. No personal token is required for public data if the repository's GITHUB_TOKEN is permitted to access the GraphQL query. If API access is denied, the job fails without publishing fake data. Review the Actions log before retrying. The workflow runs daily and only commits when assets change.
+4. To enable the playable Snake game: Settings → Pages → Build and deployment → Deploy from a branch → select your default branch and `/docs` → Save. After deployment, visit https://vjhanish.github.io/Vjhanish/. Alternatively, open `docs/index.html` locally after extracting; no server or dependencies needed. The README cannot execute JavaScript; the external game link is intentional.
+5. Your supplied trophy service is the only trophy endpoint in the README. It and the Shields.io social badges rely on external servers; their live availability is not guaranteed. Local art and GIFs do not rely on image APIs.
 
-## Files
-- README.md — main profile
-- assets/neural-banner.svg — original vector banner
-- assets/snake-dark.svg and assets/snake-light.svg — setup placeholders, overwritten by workflow
-- profile-3d-contrib/profile-night-green.svg and profile-green.svg — setup placeholders, overwritten by workflow
-- .github/workflows/profile-visuals.yml — combined generation workflow
+## Local regeneration
 
-## Credits / upstream docs
-- https://github.com/yoshi389111/github-profile-3d-contrib
-- https://github.com/Platane/snk
-- https://github.com/anuraghazra/github-readme-stats
-- https://github.com/DenverCoder1/github-readme-streak-stats
-
-No project titles, contribution counts or accomplishments were invented. Add real projects when ready.
+With Python 3.12 installed, run `python -m pip install Pillow==11.3.0` and `python scripts/render.py --demo` for a sample build. For live data supply your own GitHub token securely as `GITHUB_TOKEN` in your shell and omit `--demo`. Never commit tokens. Images are generated from a GraphQL calendar query and reflect the contributions visible to that token; private activity may be absent. No live GitHub execution was performed when packaging this ZIP.

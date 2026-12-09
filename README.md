@@ -1,41 +1,39 @@
-<!-- HANISH JAMBERI | AI/ML PORTFOLIO | @Vjhanish -->
+<!-- VJHANISH / NEURAL LAB — ULTIMATE PROFILE -->
 <div align="center">
-  <img src="./assets/neural-banner.svg" width="100%" alt="Hanish Jamberi — AI and ML student, aspiring AI engineer and full stack developer" />
-  <br/>
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=20&amp;duration=2800&amp;pause=1000&amp;color=45B8B0&amp;center=true&amp;vCenter=true&amp;width=780&amp;lines=Exploring+AI+agents+and+LLMs;Learning+to+build+reliable+ML+systems;Designing+full-stack+applications;Always+learning%2C+always+building" alt="Animated research interests" />
-  <br/>
-  <a href="https://www.linkedin.com/in/hanish-j-751a9a329"><img src="https://img.shields.io/badge/LinkedIn-102b42?style=for-the-badge&amp;logo=linkedin&amp;logoColor=7de1d7" alt="LinkedIn" /></a>
-  <a href="mailto:hanish14350@gmail.com"><img src="https://img.shields.io/badge/Email-102b42?style=for-the-badge&amp;logo=gmail&amp;logoColor=7de1d7" alt="Email" /></a>
-  <a href="https://github.com/Vjhanish"><img src="https://img.shields.io/badge/GitHub-102b42?style=for-the-badge&amp;logo=github&amp;logoColor=7de1d7" alt="GitHub" /></a>
-  <a href="https://www.instagram.com/_hxnish._/"><img src="https://img.shields.io/badge/Instagram-102b42?style=for-the-badge&amp;logo=instagram&amp;logoColor=7de1d7" alt="Instagram" /></a>
+  <img src="assets/hero.png" alt="Hanish Jamberi — AI and ML student, 3D neural processor concept" width="100%" />
   <br/><br/>
-  <a href="https://github.com/Vjhanish?tab=followers"><img src="https://img.shields.io/github/followers/Vjhanish?style=flat-square&amp;color=168e8c&amp;label=Followers" alt="GitHub followers" /></a>
-  <img src="https://komarev.com/ghpvc/?username=Vjhanish&amp;style=flat-square&amp;color=168e8c&amp;label=Profile+views" alt="Profile views" />
+  <a href="https://www.linkedin.com/in/hanish-j-751a9a329"><img src="https://img.shields.io/badge/LinkedIn-10243B?style=for-the-badge&amp;logo=linkedin&amp;logoColor=68F4DE" alt="LinkedIn" /></a>
+  <a href="mailto:hanish14350@gmail.com"><img src="https://img.shields.io/badge/Email-10243B?style=for-the-badge&amp;logo=gmail&amp;logoColor=68F4DE" alt="Email" /></a>
+  <a href="https://github.com/Vjhanish"><img src="https://img.shields.io/badge/GitHub-10243B?style=for-the-badge&amp;logo=github&amp;logoColor=68F4DE" alt="GitHub" /></a>
+  <a href="https://www.instagram.com/_hxnish._/"><img src="https://img.shields.io/badge/Instagram-10243B?style=for-the-badge&amp;logo=instagram&amp;logoColor=68F4DE" alt="Instagram" /></a>
+  <br/><br/>
+  <strong>AI & ML · Intelligent agents · Full-stack engineering</strong>
+  <br/>
+  <sub>Exploring the space between research and real-world products.</sub>
 </div>
 
-## 01 / About me
+## 01 — The engineer in progress
 
-I'm a **B.E. Computer Science (AI & ML) student** from Tamil Nadu, India, interested in the intersection of machine learning, intelligent agents and full-stack product development. My goal is to learn how to turn research concepts into reliable software that solves real problems.
+I'm Hanish Jamberi, a B.E. Computer Science (AI & ML) student from Tamil Nadu, India. I'm learning to build intelligent systems that are useful, reliable and thoughtfully designed. My long-term ambition is to become an AI engineer at OpenAI.
 
 ```python
 class HanishJamberi:
-    education = "B.E. Computer Science (AI & ML)"
-    interests = ["AI agents", "LLMs", "Machine learning", "Full-stack engineering"]
-    exploring = ["System design", "Cloud-native architecture", "AI SaaS"]
-    career_goal = "AI Engineer at OpenAI"
+    focus = ["Machine learning", "AI agents", "LLMs", "Full-stack development"]
+    learning = ["System design", "Model evaluation", "Cloud-native engineering"]
+    mission = "Turn ideas into intelligent, practical software"
 ```
 
-> Technology should simplify life — not complicate it.
+<div align="center">
+  <img src="assets/neural-orbit.gif" alt="Animated rotating 3D neural network concept" width="100%" />
+</div>
 
-## 02 / Research & engineering interests
+## 02 — Research & engineering interests
 
-| Artificial intelligence | Software engineering |
+| AI / ML | Software systems |
 | :--- | :--- |
-| **Agentic AI** — tool-using agents and autonomous workflows | **Full stack** — accessible, maintainable web applications |
-| **Machine learning** — data preparation, training and evaluation | **System design** — scalable services and clear APIs |
-| **LLMs** — exploring retrieval, grounding and evaluation | **Cloud** — containerization and deployment fundamentals |
-
-### How I aim to build intelligent systems
+| Model training, evaluation and experimentation | Full-stack application architecture |
+| Agentic systems, LLMs and retrieval | System design, APIs and deployment |
+| Data pipelines and responsible AI | Cloud, containers and open source |
 
 ```mermaid
 flowchart LR
@@ -45,15 +43,13 @@ flowchart LR
     D --> E[Deploy]
     E --> F[Monitor]
     F -. Feedback .-> B
-    classDef stage fill:#122b3e,stroke:#55c9c2,color:#e1f5f3,stroke-width:1.5px;
-    class A,B,C,D,E,F stage;
 ```
 
-*Conceptual learning workflow — not a claim of a deployed production system.*
+*Conceptual ML engineering workflow.*
 
-## 03 / Technology stack
+## 03 — Technology arsenal
 
-Tools and technologies I use or explore while learning.
+Tools I use or explore while learning.
 
 <table>
 <tr><td><b>🤖 AI / ML</b></td><td><img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" /> <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&amp;logo=tensorflow&amp;logoColor=white" /> <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&amp;logo=pytorch&amp;logoColor=white" /> <img alt="Keras" src="https://img.shields.io/badge/Keras-D00000?style=flat-square&amp;logo=keras&amp;logoColor=white" /> <img alt="Pandas" src="https://img.shields.io/badge/Pandas-150458?style=flat-square&amp;logo=pandas&amp;logoColor=white" /> <img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=flat-square&amp;logo=numpy&amp;logoColor=white" /> <img alt="Matplotlib" src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&amp;logo=plotly&amp;logoColor=white" /></td></tr>
@@ -65,68 +61,59 @@ Tools and technologies I use or explore while learning.
 <tr><td><b>🛠️ Tools</b></td><td><img alt="VS Code" src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&amp;logo=visualstudiocode&amp;logoColor=white" /> <img alt="WordPress" src="https://img.shields.io/badge/WordPress-21759B?style=flat-square&amp;logo=wordpress&amp;logoColor=white" /> <img alt="FFmpeg" src="https://img.shields.io/badge/FFmpeg-171717?style=flat-square&amp;logo=ffmpeg&amp;logoColor=white" /> <img alt="Postman" src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&amp;logo=postman&amp;logoColor=white" /></td></tr>
 </table>
 
-## 04 / Projects & open source
+## 04 — Projects & open source
 
-Explore my repositories for code, experiments and ongoing learning. I'm interested in building AI-powered applications, contributing to open source and documenting what I learn along the way.
-
-<p align="center">
-  <a href="https://github.com/Vjhanish?tab=repositories"><img src="https://img.shields.io/badge/Explore_my_repositories-168e8c?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore my repositories" /></a>
-</p>
-
-<!-- Add two or three verified project links here when ready. Include problem, approach, stack and measured results. -->
-
-## 05 / GitHub analytics
+Explore my repositories for experiments, applications and learning projects. I aim to build AI-powered products and contribute to open source while documenting my progress.
 
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Vjhanish&amp;show_icons=true&amp;theme=transparent&amp;hide_border=true&amp;bg_color=0D1726&amp;title_color=72D9D1&amp;icon_color=72D9D1&amp;text_color=D3E1EF&amp;rank_icon=github" alt="GitHub account statistics" />
-  <img width="49%" src="https://streak-stats.demolab.com?user=Vjhanish&amp;theme=dark&amp;hide_border=true&amp;background=0D1726&amp;stroke=385568&amp;ring=72D9D1&amp;fire=72D9D1&amp;currStreakNum=D3E1EF&amp;sideNums=D3E1EF&amp;currStreakLabel=72D9D1&amp;sideLabels=72D9D1&amp;dates=AABCD0" alt="GitHub contribution streak" />
-  <br/>
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vjhanish&amp;layout=compact&amp;hide_border=true&amp;bg_color=0D1726&amp;title_color=72D9D1&amp;text_color=D3E1EF&amp;langs_count=8" alt="Languages in public repositories" />
-  <br/><br/>
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Vjhanish&amp;bg_color=0D1726&amp;color=D3E1EF&amp;line=72D9D1&amp;point=9C9CFF&amp;area=true&amp;area_color=168e8c&amp;hide_border=true&amp;radius=10" alt="GitHub activity graph" />
+  <a href="https://github.com/Vjhanish?tab=repositories"><img src="https://img.shields.io/badge/Explore_repositories-10243B?style=for-the-badge&amp;logo=github&amp;logoColor=68F4DE" alt="Explore repositories" /></a>
 </div>
 
-## 06 / Contribution skyline
+## 05 — GitHub intelligence dashboard
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green.svg" />
-    <img src="./profile-3d-contrib/profile-night-green.svg" width="100%" alt="Personal 3D GitHub contribution calendar" />
-  </picture>
-  <br/><br/>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/snake-light.svg" />
-    <img src="./assets/snake-light.svg" width="100%" alt="Animated snake tracing my GitHub contributions" />
-  </picture>
+  <img src="assets/telemetry.png" width="100%" alt="Contribution totals, active days and peak daily activity" />
+  <img src="assets/contribution-city.png" width="100%" alt="Isometric 3D contribution calendar city" />
+  <img src="assets/activity-signal.png" width="100%" alt="30-day activity graph and coding streaks" />
 </div>
 
-<!-- Both visuals are generated for Vjhanish by .github/workflows/profile-visuals.yml. -->
+<sub>Calendar visuals update daily through GitHub Actions. Before the first successful refresh, sample graphics are explicitly marked as demonstrations.</sub>
 
-## 07 / Achievements
+## 06 — Achievements
 
 <div align="center">
-  <a href="https://github.com/Vjhanish">
-    <img src="https://trophygithubreadmelang.cybee.dpdns.org/?username=Vjhanish" width="100%" alt="Vjhanish GitHub trophies" />
+  <a href="https://trophygithubreadmelang.cybee.dpdns.org/?username=Vjhanish">
+    <img src="https://trophygithubreadmelang.cybee.dpdns.org/?username=Vjhanish" alt="Vjhanish GitHub trophies" width="100%" />
   </a>
 </div>
 
-## 08 / Learning roadmap
-
-| Focus | Next milestone |
-| :--- | :--- |
-| AI / ML | Deepen model evaluation, LLM and agent fundamentals |
-| Product engineering | Build AI SaaS applications with usable interfaces |
-| Infrastructure | Practice system design and cloud deployment |
-| Community | Contribute to open source and share technical notes |
-
----
+## 07 — Neural arcade
 
 <div align="center">
-  <h3>Let's build something meaningful.</h3>
-  <p>Open to learning, collaboration and conversations about AI &amp; software engineering.</p>
-  <a href="https://www.linkedin.com/in/hanish-j-751a9a329">LinkedIn</a> · <a href="mailto:hanish14350@gmail.com">Email</a> · <a href="https://github.com/Vjhanish?tab=repositories">Repositories</a>
+  <img src="assets/snake-neon.gif" width="100%" alt="Neon contribution snake animation" />
+  <img src="assets/chase-gold.gif" width="100%" alt="Pac-Man-style contribution chase animation" />
+</div>
+
+<details>
+<summary>Two more contribution snake themes — ultraviolet and gold</summary>
+<br/>
+<img src="assets/snake-violet.gif" width="100%" alt="Ultraviolet contribution snake animation" />
+<img src="assets/snake-gold.gif" width="100%" alt="Gold contribution snake animation" />
+</details>
+
+**Play the real game:** [Neural Arcade](https://vjhanish.github.io/Vjhanish/) — Classic, Turbo and Portal modes, keyboard and mobile controls. The game opens on GitHub Pages after site setup; README animations are visual previews, not interactive games.
+
+## 08 — Learning roadmap
+
+| Explore | Build | Improve |
+| :--- | :--- | :--- |
+| AI agents & LLMs | AI-powered applications | Evaluation and responsible AI |
+| System design | Full-stack products | Reliability and performance |
+| Cloud-native architecture | Open-source contributions | Engineering fundamentals |
+
+<div align="center">
+  <br/>
+  <strong>Build with curiosity. Learn with purpose.</strong>
   <br/><br/>
-  <sub>HANISH JAMBERI &nbsp; / &nbsp; LEARN · BUILD · ITERATE</sub>
+  <a href="mailto:hanish14350@gmail.com">Get in touch</a> · <a href="https://github.com/Vjhanish">GitHub</a> · <a href="https://www.linkedin.com/in/hanish-j-751a9a329">LinkedIn</a>
 </div>
