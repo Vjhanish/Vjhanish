@@ -1,0 +1,46 @@
+name: Profile visuals
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '35 21 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-visuals
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout default branch
+        uses: actions/checkout@v5
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - name: Generate 3D contribution calendars
+        uses: yoshi389111/github-profile-3d-contrib@latest
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: Vjhanish
+      - name: Generate contribution animations
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: Vjhanish
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          outputs: |
+            assets/snake-dark.svg?palette=github-dark&color_snake=#72d9d1&color_dots=#161b22,#153d45,#21666a,#2e9c92,#72d9d1
+            assets/snake-light.svg?palette=github-light&color_snake=#168e8c&color_dots=#ebedf0,#bce9df,#77cbbd,#29998d,#12675e
+      - name: Publish generated visuals
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- profile-3d-contrib/profile-night-green.svg profile-3d-contrib/profile-green.svg assets/snake-dark.svg assets/snake-light.svg
+          if git diff --cached --quiet; then
+            echo "No visual changes to publish."
+          else
+            git commit -m "chore: refresh profile visuals"
+            git push origin HEAD
+          fi
