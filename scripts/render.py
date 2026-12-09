@@ -138,7 +138,7 @@ def arcade(weeks,demo,theme,kind='snake'):
                 gx,gy=pos(path[max(0,k-lag)]); d.rounded_rectangle((gx-6,gy-7,gx+6,gy+6),radius=4,fill=c); d.ellipse((gx-4,gy-3,gx-1,gy),fill='white'); d.ellipse((gx+1,gy-3,gx+4,gy),fill='white')
         text(d,(22,185),f'FOOD {score:03d}   /   {len(remaining):03d} LEFT',12,INK,True); text(d,(w-275,185),'PREVIEW  /  SLOW CALENDAR RUN',12,MUT)
         frames.append(frame.quantize(palette=palette,dither=Image.Dither.NONE))
-    durations=[200]*len(frames); durations[0]=500; durations[-1]=1600
+    durations=[320]*len(frames); durations[0]=500; durations[-1]=1600
     frames[0].save(OUT/f'{kind}-{theme}.gif',save_all=True,append_images=frames[1:],duration=durations,loop=0,optimize=True,disposal=1)
 def orbit():
     # Rotating three-dimensional point cloud, perspective projection and depth ordering.

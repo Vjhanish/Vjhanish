@@ -15,7 +15,7 @@ I build practical AI applications using Python, generative AI APIs, machine lear
 
 **Currently:** B.E. Artificial Intelligence & Machine Learning · K.S. Rangasamy College of Technology · 2024–2028 · Tamil Nadu, India.
 
-## 🧠 Selected AI projects
+## <img src="assets/icons/ai-ml-symbol.svg" width="24" alt="" /> Selected AI projects
 
 <table>
 <tr><td width="12%" align="center"><img src="assets/icons/health-symbol.svg" alt="" width="24" /><br/>01</td><td><b>Pranava Health AI</b><br/><i>AI-powered health assistance platform · Developed</i><br/><br/>Symptom analysis and preliminary health guidance using the Google Gemini API and medication information. Integrated multilingual and voice-enabled interaction, plus location-based doctor and hospital discovery. Designed for accessible, user-focused preliminary assistance, not a substitute for professional medical advice.<br/><br/><img src="assets/icons/google-gemini.svg" alt="Google Gemini" height="34" /> <img src="assets/icons/voice-interaction.svg" alt="Voice Interaction" height="34" /> <img src="assets/icons/location-discovery.svg" alt="Location Discovery" height="34" /></td></tr>
@@ -25,7 +25,7 @@ I build practical AI applications using Python, generative AI APIs, machine lear
 
 <a href="https://github.com/Vjhanish?tab=repositories"><img src="assets/icons/explore-repositories.svg" alt="Explore Repositories" height="34" /></a>
 
-## ⚡ Technical toolkit
+## <img src="assets/icons/programming-symbol.svg" width="24" alt="" /> Technical toolkit
 
 <table>
 <tr><td width="23%"><img src="assets/icons/ai-ml-symbol.svg" alt="" width="24" /> <b>AI / ML</b></td><td><img src="assets/icons/machine-learning.svg" alt="Machine Learning" height="34" /> <img src="assets/icons/generative-ai.svg" alt="Generative AI" height="34" /> <img src="assets/icons/prompt-engineering.svg" alt="Prompt Engineering" height="34" /> <img src="assets/icons/ai-automation.svg" alt="AI Automation" height="34" /> <img src="assets/icons/openai-api.svg" alt="OpenAI API" height="34" /> <img src="assets/icons/google-gemini.svg" alt="Google Gemini" height="34" /> <img src="assets/icons/hugging-face.svg" alt="Hugging Face" height="34" /></td></tr>
@@ -38,14 +38,14 @@ I build practical AI applications using Python, generative AI APIs, machine lear
 
 <div align="center"><img src="assets/neural-orbit.gif" width="100%" alt="Rotating conceptual 3D neural network" /></div>
 
-## 🎓 Education
+## <img src="assets/icons/education-symbol.svg" width="24" alt="" /> Education
 
 | Qualification | Institution | Period | Result |
 | :--- | :--- | :--- | :--- |
-| 🎓 B.E. Artificial Intelligence & Machine Learning | K.S. Rangasamy College of Technology, Tiruchengode, Tamil Nadu | Aug 2024 – May 2028 | **CGPA 7.95** |
-| 📘 Higher Secondary Education | Pachamuthu Matric Higher Secondary School, Dharmapuri, Tamil Nadu | 2022–2024 | **81%** |
+| B.E. Artificial Intelligence & Machine Learning | K.S. Rangasamy College of Technology, Tiruchengode, Tamil Nadu | Aug 2024 – May 2028 | **CGPA 7.95** |
+| Higher Secondary Education | Pachamuthu Matric Higher Secondary School, Dharmapuri, Tamil Nadu | 2022–2024 | **81%** |
 
-## 🏅 Certifications & leadership
+## <img src="assets/icons/certification-symbol.svg" width="24" alt="" /> Certifications & leadership
 
 | Credential | Issuer |
 | :--- | :--- |
@@ -55,10 +55,10 @@ I build practical AI applications using Python, generative AI APIs, machine lear
 
 **AEVA Association**
 
-- 👥 Technical Coordinator · 2026–2027
-- 📅 Event Coordinator · 2025–2026
+- Technical Coordinator · 2026–2027
+- Event Coordinator · 2025–2026
 
-## 💻 Problem solving · LeetCode
+## <img src="assets/icons/leetcode-symbol.svg" width="24" alt="" /> Problem solving · LeetCode
 
 <div align="center">
   <a href="https://leetcode.com/u/HANISH143/"><img src="assets/leetcode.svg" width="100%" alt="LeetCode HANISH143: rank 375273; Python 248, Java 124, C 75 problems solved by language; snapshot 9 Dec 2026" /></a>
@@ -72,7 +72,7 @@ I build practical AI applications using Python, generative AI APIs, machine lear
 
 <sub>Source: <a href="https://leetcode.com/u/HANISH143/">public LeetCode profile</a>, snapshot 9 December 2026. Language and topic counts may overlap; no total solved count is inferred. Visit the profile for current stats.</sub>
 
-## 📊 GitHub contribution intelligence
+## <img src="assets/icons/activity-symbol.svg" width="24" alt="" /> GitHub contribution intelligence
 
 <div align="center">
   <img src="assets/telemetry.png" width="100%" alt="Contribution totals, active days and peak daily activity" />
@@ -82,20 +82,20 @@ I build practical AI applications using Python, generative AI APIs, machine lear
 
 <sub>Daily GitHub Actions refresh. Demo-labelled visuals are illustrative until the first successful calendar fetch.</sub>
 
-## 🏆 GitHub trophies
+## <img src="assets/icons/trophy-symbol.svg" width="24" alt="" /> GitHub trophies
 
 <div align="center">
   <a href="https://trophygithubreadmelang.cybee.dpdns.org/?username=Vjhanish"><img src="https://trophygithubreadmelang.cybee.dpdns.org/?username=Vjhanish" width="100%" alt="Vjhanish GitHub trophies" /></a>
 </div>
 
-## 🐍 Contribution arcade
+## <img src="assets/icons/arcade-symbol.svg" width="24" alt="" /> Contribution arcade
 
 <div align="center">
   <img src="assets/snake-neon.gif" width="100%" alt="Green snake slowly consumes contribution cells with a connected body and food counter" />
 </div>
 
 <details>
-<summary>🎮 More arcade themes: violet snake, golden snake, maze chase</summary>
+<summary>More arcade themes: violet snake, golden snake, maze chase</summary>
 <br/>
 <img src="assets/snake-violet.gif" width="100%" alt="Violet Snake animation" />
 <img src="assets/snake-gold.gif" width="100%" alt="Gold Snake animation" />
@@ -104,9 +104,9 @@ I build practical AI applications using Python, generative AI APIs, machine lear
 
 <div align="center"><a href="https://vjhanish.github.io/Vjhanish/"><img src="assets/icons/play-snake.svg" alt="Play Snake" height="34" /></a></div>
 
-<sub>Animations traverse one cell every 200 ms. The playable Snake has relaxed Classic, faster Turbo and wraparound Portal modes with keyboard and touch controls. GitHub Pages setup is required for the live game.</sub>
+<sub>Animations traverse one cell every 320 ms. The playable Snake has relaxed Classic, faster Turbo and wraparound Portal modes with keyboard and touch controls. GitHub Pages setup is required for the live game.</sub>
 
-## 🔭 Interests & direction
+## <img src="assets/icons/interest-symbol.svg" width="24" alt="" /> Interests & direction
 
 AI & machine learning · building intelligent systems · exploring AI tools and open-source technologies · coding. My long-term ambition is to become an AI engineer at OpenAI.
 
