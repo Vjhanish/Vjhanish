@@ -82,9 +82,11 @@ View current contribution activity on the [GitHub profile](https://github.com/Vj
   <a href="https://trophygithubreadmelang.cybee.dpdns.org/?username=Vjhanish"><img src="https://trophygithubreadmelang.cybee.dpdns.org/?username=Vjhanish" width="100%" alt="Vjhanish GitHub trophies" /></a>
 </div>
 
-## <img src="assets/icons/arcade-symbol.svg" width="24" alt="" /> Contribution arcade
+## <img src="assets/icons/arcade-symbol.svg" width="24" alt="" /> Play Snake
 
 <div align="center"><a href="https://vjhanish.github.io/Vjhanish/"><img src="assets/icons/play-snake.svg" alt="Play Snake" height="34" /></a></div>
+
+**[Open the Snake game](https://vjhanish.github.io/Vjhanish/)** · Or open [the game file](docs/index.html) locally.
 
 <sub>Play Snake in Classic, Turbo or Portal mode with keyboard and touch controls. GitHub Pages setup is required for the live game.</sub>
 
