@@ -74,13 +74,7 @@ I build practical AI applications using Python, generative AI APIs, machine lear
 
 ## <img src="assets/icons/activity-symbol.svg" width="24" alt="" /> GitHub contribution intelligence
 
-<div align="center">
-  <img src="assets/telemetry.png" width="100%" alt="Contribution totals, active days and peak daily activity" />
-  <img src="assets/contribution-city.png" width="100%" alt="Isometric 3D contribution calendar skyline" />
-  <img src="assets/activity-signal.png" width="100%" alt="30-day contribution activity and streaks" />
-</div>
-
-<sub>Daily GitHub Actions refresh. Demo-labelled visuals are illustrative until the first successful calendar fetch.</sub>
+View current contribution activity on the [GitHub profile](https://github.com/Vjhanish).
 
 ## <img src="assets/icons/trophy-symbol.svg" width="24" alt="" /> GitHub trophies
 
@@ -90,21 +84,9 @@ I build practical AI applications using Python, generative AI APIs, machine lear
 
 ## <img src="assets/icons/arcade-symbol.svg" width="24" alt="" /> Contribution arcade
 
-<div align="center">
-  <img src="assets/snake-neon.gif" width="100%" alt="Green snake slowly consumes contribution cells with a connected body and food counter" />
-</div>
-
-<details>
-<summary>More arcade themes: violet snake, golden snake, maze chase</summary>
-<br/>
-<img src="assets/snake-violet.gif" width="100%" alt="Violet Snake animation" />
-<img src="assets/snake-gold.gif" width="100%" alt="Gold Snake animation" />
-<img src="assets/chase-gold.gif" width="100%" alt="Maze chase animation" />
-</details>
-
 <div align="center"><a href="https://vjhanish.github.io/Vjhanish/"><img src="assets/icons/play-snake.svg" alt="Play Snake" height="34" /></a></div>
 
-<sub>Animations traverse one cell every 320 ms. The playable Snake has relaxed Classic, faster Turbo and wraparound Portal modes with keyboard and touch controls. GitHub Pages setup is required for the live game.</sub>
+<sub>Play Snake in Classic, Turbo or Portal mode with keyboard and touch controls. GitHub Pages setup is required for the live game.</sub>
 
 ## <img src="assets/icons/interest-symbol.svg" width="24" alt="" /> Interests & direction
 

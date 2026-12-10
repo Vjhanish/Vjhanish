@@ -1,5 +1,5 @@
-"""Generate self-contained profile art. Demo mode never impersonates real activity."""
-import argparse, datetime as dt, json, math, os, random, urllib.request
+"""Generate profile art from GitHub contribution data."""
+import json, math, os, urllib.request
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 ROOT=Path(__file__).resolve().parents[1]; OUT=ROOT/'assets'
@@ -46,29 +46,18 @@ def hero():
     text(d,(58,392),'@Vjhanish     •     TAMIL NADU, INDIA',15,MUT)
     text(d,(819,401),'NEURAL CORE / CONCEPT ART',13,MUT)
     im.save(OUT/'hero.png')
-def calendar(demo):
-    if demo:
-        rng=random.Random(14); today=dt.date.today(); start=today-dt.timedelta(days=363)
-        start-=dt.timedelta(days=(start.weekday()+1)%7)
-        weeks=[]
-        while start<=today:
-            week=[]
-            for _ in range(7):
-                if start>today: break
-                week.append({'date':str(start),'weekday':(start.weekday()+1)%7,'contributionCount':rng.choice([0,0,0,1,2,3,5,8,12])}); start+=dt.timedelta(days=1)
-            weeks.append({'contributionDays':week})
-        return weeks
+def calendar():
     token=os.environ.get('GITHUB_TOKEN');
-    if not token: raise RuntimeError('GITHUB_TOKEN is required (or use --demo).')
+    if not token: raise RuntimeError('GITHUB_TOKEN is required.')
     query='query($login:String!){user(login:$login){contributionsCollection{contributionCalendar{weeks{contributionDays{date weekday contributionCount}}}}}}'
     req=urllib.request.Request('https://api.github.com/graphql',data=json.dumps({'query':query,'variables':{'login':'Vjhanish'}}).encode(),headers={'Authorization':'Bearer '+token,'Content-Type':'application/json','User-Agent':'Vjhanish-profile-renderer'})
     with urllib.request.urlopen(req,timeout=45) as response: payload=json.load(response)
     if payload.get('errors'): raise RuntimeError(str(payload['errors']))
     return payload['data']['user']['contributionsCollection']['contributionCalendar']['weeks']
 def grid(weeks): return {(i,day['weekday']):day['contributionCount'] for i,w in enumerate(weeks) for day in w['contributionDays']}
-def skyline(weeks,demo):
+def skyline(weeks):
     g=grid(weeks); im,d=base(1200,435); peak=max(g.values(),default=0); total=sum(g.values()); active=sum(v>0 for v in g.values());
-    text(d,(32,24),'01  /  CONTRIBUTION CITY',24,INK,True); text(d,(33,60),'DEMO DATA — RUN WORKFLOW TO PERSONALIZE' if demo else 'GITHUB CONTRIBUTION CALENDAR / LAST YEAR',14,CY)
+    text(d,(32,24),'01  /  CONTRIBUTION CITY',24,INK,True); text(d,(33,60),'GITHUB CONTRIBUTION CALENDAR / LAST YEAR',14,CY)
     # Week/weekday axes projected in two oblique directions; far to near.
     for i,j in sorted(g,key=lambda q:q[0]+q[1]):
         v=g[i,j]; x=90+i*17+j*9; y=144+i*2+j*15
@@ -76,12 +65,11 @@ def skyline(weeks,demo):
         h=5 if not v else 10+int(73*math.sqrt(v/max(peak,1)))
         box(d,x,y,9,5,h,c)
     d.line((33,369,1167,369),fill='#34506b',width=1)
-    text(d,(33,385),f'{total:,} contributions    /    {active} active days    /    {peak} peak day' if not demo else 'Illustrative skyline • no personal statistics shown',20,INK,True)
+    text(d,(33,385),f'{total:,} contributions    /    {active} active days    /    {peak} peak day',20,INK,True)
     im.save(OUT/'contribution-city.png')
     im,d=base(1200,190); text(d,(32,19),'02  /  ACTIVITY TELEMETRY',23,INK,True)
     for i,(title,value) in enumerate([('CONTRIBUTIONS',total),('ACTIVE DAYS',active),('PEAK DAY',peak),('WEEKS TRACKED',len(weeks))]):
-        x=32+i*288; d.rounded_rectangle((x,66,x+270,165),radius=12,fill='#14243d',outline='#385572',width=1); text(d,(x+14,78),title,13,MUT); text(d,(x+14,104),'—' if demo else f'{value:,}',35,CY,True)
-    if demo: text(d,(825,25),'AWAITING LIVE GITHUB DATA',14,MUT)
+        x=32+i*288; d.rounded_rectangle((x,66,x+270,165),radius=12,fill='#14243d',outline='#385572',width=1); text(d,(x+14,78),title,13,MUT); text(d,(x+14,104),f'{value:,}',35,CY,True)
     im.save(OUT/'telemetry.png')
     days=sorted((d for w in weeks for d in w['contributionDays']),key=lambda d:d['date']); vals=[d['contributionCount'] for d in days]; recent=vals[-30:]; streak=best=0
     for v in vals:
@@ -90,7 +78,7 @@ def skyline(weeks,demo):
     for v in reversed(vals[:-1] if vals and not vals[-1] else vals):
         if not v: break
         current+=1
-    im,d=base(1200,290); text(d,(32,19),'03  /  30-DAY ACTIVITY SIGNAL',23,INK,True); text(d,(32,52),'DEMO DATA — NOT YOUR ACTIVITY' if demo else 'Daily contributions / most recent 30 calendar days',13,CY)
+    im,d=base(1200,290); text(d,(32,19),'03  /  30-DAY ACTIVITY SIGNAL',23,INK,True); text(d,(32,52),'Daily contributions / most recent 30 calendar days',13,CY)
     top=max(recent+[1]); x0=45; bottom=225
     for k in range(4):
         y=bottom-k*44; d.line((x0,y,780,y),fill='#2c435c',width=1)
@@ -98,9 +86,9 @@ def skyline(weeks,demo):
         x=x0+i*24; h=max(2,round(v/top*130)); d.rounded_rectangle((x,bottom-h,x+16,bottom),radius=3,fill=CY if v else '#293b56')
     text(d,(45,239),'30 days ago',13,MUT); text(d,(710,239),'Today',13,MUT)
     for y,label,v in [(76,'CURRENT STREAK',current),(164,'LONGEST STREAK',best)]:
-        d.rounded_rectangle((824,y,1167,y+76),radius=12,fill='#14243d',outline='#385572'); text(d,(840,y+9),label,13,MUT); text(d,(840,y+28),'—' if demo else f'{v} days',27,CY,True)
+        d.rounded_rectangle((824,y,1167,y+76),radius=12,fill='#14243d',outline='#385572'); text(d,(840,y+9),label,13,MUT); text(d,(840,y+28),f'{v} days',27,CY,True)
     im.save(OUT/'activity-signal.png')
-def arcade(weeks,demo,theme,kind='snake'):
+def arcade(weeks,theme,kind='snake'):
     g=grid(weeks); cols=len(weeks); size=17; w=1000; h=206; ox=(w-cols*size)//2; oy=54
     colors={'neon':('#83e377','#37a96b','#192e2c'),'violet':('#d3b1ff','#8461d1','#292739'),'gold':('#ffcf72','#c38737','#332d27')}; head,body,dim=colors[theme]
     path=[(i,j) for i in range(cols) for j in (range(7) if i%2==0 else range(6,-1,-1))]
@@ -108,7 +96,7 @@ def arcade(weeks,demo,theme,kind='snake'):
     bg='#0b1622'; im=Image.new('RGB',(w,h),bg); d=ImageDraw.Draw(im)
     d.rounded_rectangle((1,1,w-2,h-2),radius=16,outline='#314756',width=2)
     text(d,(22,15),'SNAKE / '+theme.upper() if kind=='snake' else 'MAZE CHASE / GOLD',20,head,True)
-    text(d,(w-260,19),'DEMO CALENDAR' if demo else '@Vjhanish / CALENDAR',13,MUT)
+    text(d,(w-260,19),'@Vjhanish / CALENDAR',13,MUT)
     for p in path:
         x,y=pos(p); d.rounded_rectangle((x-7,y-7,x+7,y+7),radius=3,fill=dim)
     d.line((22,180,w-22,180),fill='#314756'); static=im.copy(); frames=[]; score=0; length=4
@@ -161,10 +149,10 @@ def orbit():
         frames.append(im)
     frames[0].save(OUT/'neural-orbit.gif',save_all=True,append_images=frames[1:],duration=120,loop=0,optimize=True,disposal=2)
 def main():
-    parser=argparse.ArgumentParser(); parser.add_argument('--demo',action='store_true'); args=parser.parse_args(); OUT.mkdir(exist_ok=True)
-    weeks=calendar(args.demo)
+    OUT.mkdir(exist_ok=True)
+    weeks=calendar()
     if not weeks or any(len(w['contributionDays'])>7 for w in weeks) or len(weeks)>54: raise ValueError('Unexpected calendar shape')
-    hero(); orbit(); skyline(weeks,args.demo)
-    for t in ('neon','violet','gold'): arcade(weeks,args.demo,t)
-    arcade(weeks,args.demo,'gold','chase')
+    hero(); orbit(); skyline(weeks)
+    for t in ('neon','violet','gold'): arcade(weeks,t)
+    arcade(weeks,'gold','chase')
 if __name__=='__main__': main()
